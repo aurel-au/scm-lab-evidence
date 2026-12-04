@@ -1,0 +1,3 @@
+# Review versus audit
+
+A code review is a review of a specific change by other people before it is merged, like the one I conducted on my pull request for the traceability note. Children's lines were changed and comments were added to fields that were missing, so that errors were identified early. A formal configuration audit (FCA/PCA) is a formal audit that is typically performed at a milestone or baseline. A functional configuration audit (FCA) verifies that the product satisfies the specified requirements and a physical configuration audit (PCA) verifies that the completed product conforms to its documentation. An audit examines the entire configuration against the requirements and records, a review examines one change.
